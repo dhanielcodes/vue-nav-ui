@@ -26,5 +26,10 @@
     "eslint": "^6.7.2",
     "eslint-plugin-vue": "^7.0.0-0",
     "typescript": "~3.9.3"
+  },
+  "resolutions": {
+    "cross-spawn": "^7.1.2",
+    "websocket-driver": "^0.8.3",
+    "node-forge": "^1.4.1"
   }
 }
